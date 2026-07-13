@@ -1,87 +1,226 @@
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Jaefer+Kemal!;" />
+  Jaefer Kemal
 </h1>
 
-<h3 align="center">Software Developer | Backend & Full-Stack | Ethiopia 🇪🇹</h3>
+<h3 align="center">
+  Software Engineer · Backend & Systems · Ethiopia 🇪🇹
+</h3>
+
+<p align="center">
+  Building scalable backend systems, cloud-native applications, and AI-powered products.
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/jaefer-kemal-26980b28a"><strong>LinkedIn</strong></a>
+  ·
+  <a href="https://github.com/Jaefer-Kemal"><strong>GitHub</strong></a>
+  ·
+  <a href="https://leetcode.com/u/jaeferkemal"><strong>LeetCode</strong></a>
+  ·
+  <a href="mailto:jaeferkemal@gmail.com"><strong>Email</strong></a>
+</p>
 
 <br>
 
-<div align="center">
-  🔹 I specialize in building high-quality, scalable web applications and RESTful APIs. <br>
-  🔹 My expertise lies in using Python (Django) and TypeScript (NestJS) for robust backend solutions. <br>
-  🔹 Passionate about clean architecture, solving complex problems, and optimizing performance.
-</div>
+<table>
+<tr>
 
-<div align="center" style="margin-top: 15px;">
-  <a href="mailto:jaeferkemal@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/jaefer-kemal-26980b28a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Jaefer-Kemal" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
+<td width="55%" valign="top">
 
-<hr/>
+## 👨‍💻 About
 
-<h2 align="center">⚡ Technical Skills ⚡</h2>
-<div align="center" style="margin-top: 10px;">
-<img src="https://skillicons.dev/icons?i=typescript,python,javascript,go,nestjs,django,nodejs,react,nextjs,electron,postgres,mongodb,git,docker,aws,tailwind,vscode" />
-</div>
+Computer Science & Engineering graduate ('26) from Adama Science and Technology University.
 
-<hr/>
+I enjoy designing backend architectures, building reliable APIs, and turning complex workflows into scalable software. 
 
-<h2 align="center">🚀 My Projects 🚀</h2>
+**Currently focused on:**
+- Backend & Cloud Infrastructure
+- High-concurrency Distributed Systems
+- AI / RAG Applications
+- Clean Architecture
 
-<br>
+</td>
 
-### **Git Tracker & Analytics Platform**
-> A full-stack application designed to track Git repositories and provide insights into developer productivity and project velocity.
+<td width="45%" valign="top">
 
-- **Backend:** Architected a scalable RESTful API with **NestJS** and **MongoDB**, featuring JWT authentication and Role-Based Access Control (RBAC). Documented all endpoints with **Swagger (OpenAPI)**.
-- **Frontend:** Developed a data-rich dashboard using **Next.js** to display real-time analytics on commit history, branch activity, and contribution patterns.
-- **Desktop & DevOps:** Built a cross-platform desktop client with **Electron** to sync local repositories. Implemented a full CI/CD pipeline with **GitHub Actions** for automated testing and deployment.
+## ⚡ Quick Facts
 
-<br>
+🎓 **ASTU** — BSc CSE  
+🏆 **CGPA:** 3.78 / 4.00 *(Great Distinction)*  
 
-### **IoT Light & Fan Control System**
-> An intelligent IoT system for monitoring and controlling room lighting and fan speed automatically or manually via a Nextjs app.
+💻 **400+** DSA problems solved  
 
-- **Hardware:** Programmed an **Arduino Uno** in **C/C++** to read sensor data (light, temperature) and actuate connected devices.
-- **Backend:** Developed a **NestJS** API to process incoming hardware data, bridged by a **Python script** for serial communication.
+🏅 **ECPC 2025**  
+Top 19 / 90+ national teams  
+
+🚀 **A2SV** Hackathon Quarterfinalist  
+
+</td>
+
+</tr>
+</table>
 
 <br>
 
-### **Inventory Management System API**
-> A comprehensive RESTful API built to manage sales, purchases, warehouses, products, and user roles for an inventory system.
+## 🛠 Engineering Stack
 
-- **API:** Developed using **Django REST Framework** and **PostgreSQL**, with secure endpoints protected by JWT authentication and permission classes.
-- **Features:** Implemented advanced functionalities including pagination for large datasets, search/filtering, stock tracking, inter-warehouse transfers, and detailed audit logging.
+<table>
+<tr>
+<td valign="top">
 
-<hr/>
+**Backend**<br>
+Go, Gin<br>
+FastAPI<br>
+NestJS, Express.js<br>
+Django REST
 
-<h2 align="center">🏆 Achievements & Recognition 🏆</h2>
-<div align="center">
-- **Top 20 Finish** – Ethiopian Collegiate Programming Contest 2025 (out of 90+ teams) <br>
-- **Quarterfinalist** – A2SV Inter-University Hackathon 2024
-</div>
+</td>
 
-<hr/>
+<td valign="top">
 
-<h2 align="center">📊 GitHub Stats 📊</h2>
-<div align="center">
-  <img width="390" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=Jaefer-Kemal&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width="390" src="https://github-readme-stats-salesp07.vercel.app/api?username=Jaefer-Kemal&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width="325" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Jaefer-Kemal&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10" alt="top langs" />
-</div>
+**Frontend**<br>
+Next.js<br>
+React<br>
+TypeScript<br>
+Tailwind CSS
 
-<hr/>
+</td>
 
-<div align="center">
-  <a href='https://ko-fi.com/jaeferkemal' target='_blank'>
-    <img height='64' style='border:0px;height:64px;' src='https://storage.ko-fi.com/cdn/kofi1.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' />
-  </a>
-</div>
+<td valign="top">
+
+**Infrastructure**<br>
+Docker<br>
+Google Cloud Run<br>
+GitHub Actions<br>
+Cloudflare, Vercel
+
+</td>
+
+</tr>
+<tr>
+
+<td valign="top">
+
+**Databases**<br>
+PostgreSQL<br>
+MongoDB<br>
+Redis<br>
+pgvector
+
+</td>
+
+<td valign="top">
+
+**AI Systems**<br>
+RAG Architectures<br>
+Vector Search<br>
+OpenAI Embeddings<br>
+LLM Integrations
+
+</td>
+
+<td valign="top">
+
+**Practices**<br>
+Clean Architecture<br>
+REST API Design<br>
+RBAC Schemas<br>
+CI/CD Pipelines
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+# 🚀 Featured Projects
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+### 🏥 Hospital Referral System
+High-concurrency healthcare platform enabling hospitals to safely route and track critical patient transfers.
+
+**Engineering Highlights:**
+- **Go & Gin** REST APIs
+- Leveraged **Redis** caching & **PostgreSQL** transaction locks to prevent scheduling race conditions
+- Strict JWT & **RBAC** authorization
+
+🔗 [View Source Code](https://github.com/Grand-Climax/Hospital-Referral-System)
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🤖 Oracle AI Knowledge Base
+Enterprise RAG platform for intelligent document search, contextual semantic querying, and AI assistance.
+
+**Engineering Highlights:**
+- **FastAPI** & **Next.js** architecture
+- High-speed vector retrieval using **pgvector**
+- Embeddable asynchronous AI chatbot widget
+- Secure admin knowledge management
+
+🔗 [Explore Live Demo](https://oracle-ai-frontend-x4fl.vercel.app/)
+
+</td>
+
+</tr>
+<tr>
+
+<td width="50%" valign="top">
+
+### 🎓 University Project Hub
+Academic governance API managing the complete, immutable lifecycle of student proposals and projects.
+
+**Engineering Highlights:**
+- Built using **Go** and **Clean Architecture**
+- Custom Finite State Machines (FSM)
+- Immutable history and audit trails
+
+</td>
+
+<td width="50%" valign="top">
+
+### 📊 GitTracker
+Developer productivity platform tracking local and remote Git repository analytics and commit patterns.
+
+**Engineering Highlights:**
+- **NestJS**, **MongoDB**, & **Electron**
+- Custom Node.js parser engine
+- Full CI/CD automation via **GitHub Actions**
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+# 💼 Experience
+
+### Freelance Software Engineer — Bravo Trading and Engineering PLC
+*Architected and deployed production business technology infrastructure:*
+- Developed and launched the corporate enterprise platform (`bravoethiopia.et`) using **Next.js**.
+- Built a custom **CMS** and modular administrative dashboard for internal record management.
+- Optimized performance and security via **Cloudflare** CDN, DNS routing, and SSL configurations.
+
+### Backend Engineering Intern — Impact Makers Foundation
+*Led backend architecture within an agile 5-person development sprint team:*
+- Engineered robust, optimized REST APIs using **NestJS** and **MongoDB**.
+- Designed secure JWT authentication flows and granular Role-Based Access Control (RBAC).
+- Containerized application microservices using **Docker** to eliminate configuration drift.
+
+<br>
+
+# 🏆 Achievements
+
+| Competition / Milestone | Result |
+| :--- | :--- |
+| **Ethiopian Collegiate Programming Contest (ECPC) 2025** | Top 19 / 90+ National Teams (Top 5 ASTU) |
+| **A2SV National Hackathon 2024** | Quarterfinalist out of 100+ teams |
+| **Competitive Programming** | 400+ algorithmic problems solved on LeetCode/Codeforces |
+| **ALX Africa** | Back-End Web Development Specialization Certificate |
