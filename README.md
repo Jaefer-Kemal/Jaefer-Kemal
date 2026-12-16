@@ -1,226 +1,58 @@
-<h1 align="center">
-  Jaefer Kemal
-</h1>
+<!-- Designed to match jaeferkemal.pro.et. Every image here lives in ./assets and has a light and a dark version. -->
 
-<h3 align="center">
-  Software Engineer · Backend & Systems · Ethiopia 🇪🇹
-</h3>
+<p align="center"><a href="https://jaeferkemal.pro.et"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img alt="Jaefer Kemal, software engineer in Addis Ababa. Now a software engineer at the Ethiopian Artificial Intelligence Institute, on a nationwide communication platform built with Erlang/OTP." src="./assets/hero-light.svg" width="100%"></picture></a></p>
 
-<p align="center">
-  Building scalable backend systems, cloud-native applications, and AI-powered products.
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/jaefer-kemal-26980b28a"><strong>LinkedIn</strong></a>
-  ·
-  <a href="https://github.com/Jaefer-Kemal"><strong>GitHub</strong></a>
-  ·
-  <a href="https://leetcode.com/u/jaeferkemal"><strong>LeetCode</strong></a>
-  ·
-  <a href="mailto:jaeferkemal@gmail.com"><strong>Email</strong></a>
-</p>
+<p align="center"><a href="https://jaeferkemal.pro.et"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-site-dark.svg"><img alt="jaeferkemal.pro.et" src="./assets/btn-site-light.svg"></picture></a>&nbsp;<a href="https://jaeferkemal.pro.et/Jaefer-Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cv-dark.svg"><img alt="CV (PDF)" src="./assets/btn-cv-light.svg"></picture></a>&nbsp;<a href="https://linkedin.com/in/jaefer-kemal-26980b28a"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="./assets/btn-linkedin-light.svg"></picture></a>&nbsp;<a href="https://leetcode.com/u/jaeferkemal"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-leetcode-dark.svg"><img alt="LeetCode" src="./assets/btn-leetcode-light.svg"></picture></a>&nbsp;<a href="mailto:jaeferkemal@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><img alt="Email" src="./assets/btn-email-light.svg"></picture></a></p>
 
 <br>
 
-<table>
-<tr>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-work-dark.svg"><img alt="Selected work" src="./assets/h-work-light.svg" width="100%"></picture>
 
-<td width="55%" valign="top">
+<a href="https://beamforge-eight.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-beamforge-dark.svg"><img alt="BeamForge: a course where real Erlang code is compiled and graded" src="./assets/card-beamforge-light.svg" width="100%"></picture></a>
 
-## 👨‍💻 About
+<p><sub><a href="https://beamforge-eight.vercel.app/">Open BeamForge</a> &nbsp;·&nbsp; <a href="https://github.com/Jaefer-Kemal/beamforge">Code</a> &nbsp;·&nbsp; <a href="https://jaeferkemal.pro.et/work/beamforge">Case study</a></sub></p>
 
-Computer Science & Engineering graduate ('26) from Adama Science and Technology University.
+<a href="https://jaeferkemal.pro.et/work/oracle-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-oracle-dark.svg"><img alt="Oracle AI: an assistant that answers from your own documents" src="./assets/card-oracle-light.svg" width="100%"></picture></a>
 
-I enjoy designing backend architectures, building reliable APIs, and turning complex workflows into scalable software. 
+<p><sub><a href="https://jaeferkemal.pro.et/work/oracle-ai">Case study</a> &nbsp;·&nbsp; <a href="https://github.com/Jaefer-Kemal/oracle-ai-backend">Back end</a> &nbsp;·&nbsp; <a href="https://github.com/Jaefer-Kemal/oracle-ai-frontend">Dashboard</a></sub></p>
 
-**Currently focused on:**
-- Backend & Cloud Infrastructure
-- High-concurrency Distributed Systems
-- AI / RAG Applications
-- Clean Architecture
+<a href="https://jaeferkemal.pro.et/work/hospital-referral"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-referral-dark.svg"><img alt="Hospital referral system: patient referrals with every step on record" src="./assets/card-referral-light.svg" width="100%"></picture></a>
 
-</td>
+<p><sub><a href="https://jaeferkemal.pro.et/work/hospital-referral">Case study</a> &nbsp;·&nbsp; <a href="https://github.com/Grand-Climax/Hospital-Referral-System">Back end</a> &nbsp;·&nbsp; <a href="https://github.com/Grand-Climax/referral_ml">Scoring service</a></sub></p>
 
-<td width="45%" valign="top">
+<a href="https://jaeferkemal.pro.et/work/bravo-ethiopia"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-bravo-dark.svg"><img alt="Bravo Trading and Engineering: a company website that opened doors abroad" src="./assets/card-bravo-light.svg" width="100%"></picture></a>
 
-## ⚡ Quick Facts
+<p><sub><a href="https://bravoethiopia.et">Visit bravoethiopia.et</a> &nbsp;·&nbsp; <a href="https://jaeferkemal.pro.et/work/bravo-ethiopia">Case study</a></sub></p>
 
-🎓 **ASTU** — BSc CSE  
-🏆 **CGPA:** 3.78 / 4.00 *(Great Distinction)*  
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-more-dark.svg"><img alt="Also built" src="./assets/h-more-light.svg" width="100%"></picture>
 
-💻 **400+** DSA problems solved  
+<p align="center"><a href="https://github.com/FinalCapstoneProjectt/backend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-projexcel-dark.svg"><img alt="ProjeXcel: university projects from proposal to final grade" src="./assets/card-projexcel-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/Jaefer-Kemal/GTracker-Desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-gittracker-dark.svg"><img alt="Git Tracker: a team's Git activity without sending code out" src="./assets/card-gittracker-light.svg" width="49%"></picture></a></p>
 
-🏅 **ECPC 2025**  
-Top 19 / 90+ national teams  
+<details>
+<summary><b>Smaller projects</b></summary>
+<br>
 
-🚀 **A2SV** Hackathon Quarterfinalist  
+- [**pomodoro-desktop-elixir**](https://github.com/Jaefer-Kemal/pomodoro-desktop-elixir): a Windows study timer built with Phoenix LiveView and elixir-desktop
+- [**Inventory-Management-API**](https://github.com/Jaefer-Kemal/Inventory-Management-API): stock, transfers, purchases and sales across several warehouses, with a history of every change. My first back end, built in the ALX back-end program.
+- [**sentimental-analysis-in-amharic**](https://github.com/Jaefer-Kemal/sentimental-analysis-in-amharic): team project fine-tuning an Amharic BERT on AfriSenti tweets
+- [**yt-halo**](https://github.com/Jaefer-Kemal/yt-halo): a privacy-first Chrome extension that keeps YouTube focused. My passion project, still early and in progress.
 
-</td>
-
-</tr>
-</table>
+</details>
 
 <br>
 
-## 🛠 Engineering Stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.svg"><img alt="What I use" src="./assets/h-stack-light.svg" width="100%"></picture>
 
-<table>
-<tr>
-<td valign="top">
-
-**Backend**<br>
-Go, Gin<br>
-FastAPI<br>
-NestJS, Express.js<br>
-Django REST
-
-</td>
-
-<td valign="top">
-
-**Frontend**<br>
-Next.js<br>
-React<br>
-TypeScript<br>
-Tailwind CSS
-
-</td>
-
-<td valign="top">
-
-**Infrastructure**<br>
-Docker<br>
-Google Cloud Run<br>
-GitHub Actions<br>
-Cloudflare, Vercel
-
-</td>
-
-</tr>
-<tr>
-
-<td valign="top">
-
-**Databases**<br>
-PostgreSQL<br>
-MongoDB<br>
-Redis<br>
-pgvector
-
-</td>
-
-<td valign="top">
-
-**AI Systems**<br>
-RAG Architectures<br>
-Vector Search<br>
-OpenAI Embeddings<br>
-LLM Integrations
-
-</td>
-
-<td valign="top">
-
-**Practices**<br>
-Clean Architecture<br>
-REST API Design<br>
-RBAC Schemas<br>
-CI/CD Pipelines
-
-</td>
-
-</tr>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="Languages: Go, Python, TypeScript, Erlang, Elixir, SQL. Frameworks: Gin, FastAPI, Django REST, NestJS, Express, Next.js, Phoenix LiveView. Data: PostgreSQL, pgvector, Redis, MongoDB, SQLite. Shipping: Docker, Google Cloud Run, Render, Vercel, Cloudflare, GitHub Actions." src="./assets/stack-light.svg" width="100%"></picture>
 
 <br>
 
-# 🚀 Featured Projects
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-background-dark.svg"><img alt="Background" src="./assets/h-background-light.svg" width="100%"></picture>
 
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🏥 Hospital Referral System
-High-concurrency healthcare platform enabling hospitals to safely route and track critical patient transfers.
-
-**Engineering Highlights:**
-- **Go & Gin** REST APIs
-- Leveraged **Redis** caching & **PostgreSQL** transaction locks to prevent scheduling race conditions
-- Strict JWT & **RBAC** authorization
-
-🔗 [View Source Code](https://github.com/Grand-Climax/Hospital-Referral-System)
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🤖 Oracle AI Knowledge Base
-Enterprise RAG platform for intelligent document search, contextual semantic querying, and AI assistance.
-
-**Engineering Highlights:**
-- **FastAPI** & **Next.js** architecture
-- High-speed vector retrieval using **pgvector**
-- Embeddable asynchronous AI chatbot widget
-- Secure admin knowledge management
-
-🔗 [Explore Live Demo](https://oracle-ai-frontend-x4fl.vercel.app/)
-
-</td>
-
-</tr>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🎓 University Project Hub
-Academic governance API managing the complete, immutable lifecycle of student proposals and projects.
-
-**Engineering Highlights:**
-- Built using **Go** and **Clean Architecture**
-- Custom Finite State Machines (FSM)
-- Immutable history and audit trails
-
-</td>
-
-<td width="50%" valign="top">
-
-### 📊 GitTracker
-Developer productivity platform tracking local and remote Git repository analytics and commit patterns.
-
-**Engineering Highlights:**
-- **NestJS**, **MongoDB**, & **Electron**
-- Custom Node.js parser engine
-- Full CI/CD automation via **GitHub Actions**
-
-</td>
-
-</tr>
-</table>
+- **Degree:** B.Sc. Computer Science and Engineering, Adama Science and Technology University, with great distinction.
+- **A2SV:** Africa to Silicon Valley, Generation 6.
+- **Earlier work:** AI code reviewer at AfterQuery and Revelo, and software engineering intern at GoldenAge Technology and IE Network Solutions.
 
 <br>
 
-# 💼 Experience
-
-### Freelance Software Engineer — Bravo Trading and Engineering PLC
-*Architected and deployed production business technology infrastructure:*
-- Developed and launched the corporate enterprise platform (`bravoethiopia.et`) using **Next.js**.
-- Built a custom **CMS** and modular administrative dashboard for internal record management.
-- Optimized performance and security via **Cloudflare** CDN, DNS routing, and SSL configurations.
-
-### Backend Engineering Intern — Impact Makers Foundation
-*Led backend architecture within an agile 5-person development sprint team:*
-- Engineered robust, optimized REST APIs using **NestJS** and **MongoDB**.
-- Designed secure JWT authentication flows and granular Role-Based Access Control (RBAC).
-- Containerized application microservices using **Docker** to eliminate configuration drift.
-
-<br>
-
-# 🏆 Achievements
-
-| Competition / Milestone | Result |
-| :--- | :--- |
-| **Ethiopian Collegiate Programming Contest (ECPC) 2025** | Top 19 / 90+ National Teams (Top 5 ASTU) |
-| **A2SV National Hackathon 2024** | Quarterfinalist out of 100+ teams |
-| **Competitive Programming** | 400+ algorithmic problems solved on LeetCode/Codeforces |
-| **ALX Africa** | Back-End Web Development Specialization Certificate |
+<a href="https://jaeferkemal.pro.et/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg"><img alt="Tell me what you need. A few sentences is enough; I usually reply within one working day. Start a project." src="./assets/contact-light.svg" width="100%"></picture></a>
