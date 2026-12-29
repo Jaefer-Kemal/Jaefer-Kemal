@@ -6,6 +6,7 @@
 
 <br>
 
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-work-dark.svg"><img alt="Selected work" src="./assets/h-work-light.svg" width="100%"></picture>
 
 <a href="https://beamforge-eight.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-beamforge-dark.svg"><img alt="BeamForge: a course where real Erlang code is compiled and graded" src="./assets/card-beamforge-light.svg" width="100%"></picture></a>
